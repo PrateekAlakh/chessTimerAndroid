@@ -13,3 +13,15 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+*.jks
+*.p12
+*.keystore
+keystore.properties
+
+.signing/
+*.pfx
+*.pem
+*.key
+*.apk
+*.aab

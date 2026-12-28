@@ -1,5 +1,3 @@
 <resources>
-    <string name="app_name">CHESS TIMER</string>
-    <string name="select_time">Select the time</string>
-    <string name="start_game_button">Start Game</string>
+    <string name="app_name">Chess Timer</string>
 </resources>
