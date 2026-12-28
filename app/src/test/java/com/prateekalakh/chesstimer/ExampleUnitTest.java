@@ -1,4 +1,4 @@
-package com.example.myapplication;
+package com.prateekalakh.chesstimer;
 
 import org.junit.Test;
 
